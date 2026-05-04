@@ -47,7 +47,7 @@ nav {
   margin: 16px;
 }
 .list-item-links {
-  color: var(--text-secundary-color);
+  color: var(--azul-escuro-color);
   text-decoration: none;
   font-weight: var(--menu-text-weight);
   font-size: 24px;
