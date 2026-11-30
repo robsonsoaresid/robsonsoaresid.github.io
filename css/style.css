@@ -40,6 +40,7 @@ body, img, h1, p fiEldset, legend, label, input, select, textarea, button {
 }
 
 body {
+  background-color: var(--text-secundary-color);
   font-family: "Montserrat";
   color: var(--text-primary-colorprimary-color);
 }
