@@ -1,5 +1,4 @@
-
-import { createTheme } from '@mui/material/styles';
+import { createTheme } from "@mui/material/styles";
 
 const theme = createTheme({
   typography: {
@@ -18,6 +17,14 @@ const theme = createTheme({
       fontWeight: 600,
     },
     h4: {
+      fontFamily: '"Cormorant Garamond", serif',
+      fontWeight: 600,
+    },
+    h5: {
+      fontFamily: '"Cormorant Garamond", serif',
+      fontWeight: 600,
+    },
+    h6: {
       fontFamily: '"Cormorant Garamond", serif',
       fontWeight: 600,
     },

@@ -12,7 +12,7 @@ function Header() {
       <Box
         sx={{
           width: "100%",
-          backgroundColor: "blue",
+          backgroundColor: "#4b3d36",
           display: "flex",
           flexDirection: {
             xs: "column",
@@ -23,12 +23,14 @@ function Header() {
             sm: "center",
           },
           justifyContent: "space-between",
+          position: "relative",
+          zIndex: 10,
         }}
       >
         <Box
           component="nav"
           sx={{
-            backgroundColor: "blue",
+            backgroundColor: "#4b3d36",
             color: "#fff",
             p: 2,
           }}
@@ -44,7 +46,9 @@ function Header() {
               variant="h1"
               sx={{
                 fontSize: { xs: "1.1rem", sm: "2.5rem" },
-                color: "inherit",
+                fontWeight: 600,
+                color: "#faf6ed",
+                letterSpacing: "1px",
               }}
             >
               Capela Santa Luzia
@@ -73,12 +77,17 @@ function Header() {
               sm: "row",
             },
             backgroundColor: {
-              xs: "#fff",
-              sm: "blue",
+              xs: "#4b3d36",
+              sm: "#4b3d36",
             },
+
             color: {
-              xs: "#33353F",
-              sm: "#fff",
+              xs: "#fdf1eb",
+              sm: "#faf6ed",
+            },
+            border: {
+              xs: "1px solid rgba(255, 255, 255, 0.35)",
+              sm: "none",
             },
             width: { xs: "100%", sm: "auto" },
             boxSizing: "border-box",
@@ -96,6 +105,13 @@ function Header() {
             "& a:hover": {
               opacity: 0.75,
             },
+            position: {
+              xs: "absolute",
+              sm: "static",
+            },
+            top: "100%",
+            left: 0,
+            zIndex: 10,
           }}
         >
           <li>
